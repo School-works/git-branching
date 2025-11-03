@@ -1,7 +1,18 @@
 body {
     background-color: rgb(34, 124, 124);
+    padding-top: 70px;
+    
 }
 
 .title {
     text-align: center;
+}
+
+.navbar {
+    background-color: transparent !important;
+    transition: background-color .2s ease;
+}
+
+.navbar.scrolled {
+    background-color: rgba(0,0,0,0.6) !important;
 }
